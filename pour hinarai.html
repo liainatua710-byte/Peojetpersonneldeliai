@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+    <html lang="fr">
+        <head>
+            <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hinarai</title>
+
+<!-- Importation de la police et des couleurs -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e9b6ff, #feffe1);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  color: #333;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 700px;
+  box-shadow: 0 0 30px rgba(255, 192, 203, 0.5);
+  text-align: center;
+  animation: fadeIn 2s ease;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  color: #b454e7;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin: 20px 0;
+}
+
+.heart {
+  color: #e75480;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.2); opacity: 0.7; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+button {
+  background-color: #b454e7;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #ff8da1;
+}
+
+/* Petits cœurs animés en fond */
+.heart-bg {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.heart-bg span {
+  position: absolute;
+  display: block;
+  color: rgba(255, 192, 203, 0.6);
+  font-size: 24px;
+  animation: floatHearts 10s linear infinite;
+}
+
+@keyframes floatHearts {
+  0% {
+    transform: translateY(100vh) scale(0);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1.3);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart-bg">
+  <span style="left:10%">💖</span>
+  <span style="left:30%">💗</span>
+  <span style="left:50%">💞</span>
+  <span style="left:70%">💕</span>
+  <span style="left:90%">💘</span>
+</div>
+
+<div class="container">
+  <h1>Pour toi, mon coeur 💌</h1>
+  <p>
+    Depuis que t'es entrée dans ma vie, tout semble plus agréable à vivre.<br>
+    Même les jours simples deviennent spéciaux quand je sais que t'es là. <span class="heart">♥</span>
+  </p>
+  <p>
+    J’aime ta façon de sourire, ta voix, ton regard, et tout ces soirs qu'on passe à s'écrire sans s'occuper du lendemain.<br>
+    Ces deux mois avec toi m’ont déjà apporté plus que je ne l’imaginais.
+  </p>
+  <p>
+    Je ne sais pas où tout ça nous mènera, mais je sais que je veux continuer à te découvrir, pas à pas, je sais que je ne suis pas prêt de partir.<br>
+    Merci d’être toi. 🕊️
+  </p>
+  <p>
+    — <em>De tout cœur, l'homme de ta vie le meilleur du monde</em>
+  </p>
+
+  <button onclick="window.open('https://www.youtube.com/watch?v=u7XjPmN-tHw&list=RDu7XjPmN-tHw&start_radio=1')">
+    🎵 ça me fait penser à toi 💘
+  </button>
+</div>
+
+</body>
+</html>
